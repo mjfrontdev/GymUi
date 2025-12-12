@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { FaDumbbell, FaRunning, FaHeartbeat } from 'react-icons/fa'
 import { IoMdFitness } from 'react-icons/io'
+import { motion } from 'framer-motion'
 
 const Programs = () => {
   const { t } = useTranslation()
@@ -35,28 +36,41 @@ const Programs = () => {
   return (
     <section id="programs" className="py-20 bg-dark-900">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
+        <motion.div
+          initial={{ opacity: 0, y: -20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-12"
+        >
           <p className="text-primary-500 text-sm uppercase tracking-wider mb-2">
             {t('programs.title')}
           </p>
           <h2 className="text-3xl lg:text-4xl font-bold text-white">
             {t('programs.subtitle')}
           </h2>
-        </div>
+        </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {programs.map((program, index) => {
             const Icon = program.icon
             return (
-              <div
+              <motion.div
                 key={index}
-                className={`rounded-xl p-6 border transition-all hover:scale-105 ${
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
+                whileHover={{ scale: 1.05, y: -5 }}
+                className={`rounded-xl p-6 border transition-all ${
                   program.highlighted
                     ? 'bg-primary-700 border-primary-600'
                     : 'bg-dark-800 border-dark-700 hover:border-primary-600'
                 }`}
               >
-                <div
+                <motion.div
+                  whileHover={{ rotate: 360 }}
+                  transition={{ duration: 0.6 }}
                   className={`w-16 h-16 rounded-lg flex items-center justify-center mb-4 ${
                     program.highlighted
                       ? 'bg-white/20'
@@ -68,7 +82,7 @@ const Programs = () => {
                       program.highlighted ? 'text-white' : 'text-primary-500'
                     }`}
                   />
-                </div>
+                </motion.div>
                 <h3
                   className={`text-xl font-semibold mb-3 ${
                     program.highlighted ? 'text-white' : 'text-white'
@@ -93,7 +107,7 @@ const Programs = () => {
                 >
                   {t('programs.readMore')} →
                 </a>
-              </div>
+              </motion.div>
             )
           })}
         </div>

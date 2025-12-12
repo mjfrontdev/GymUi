@@ -23,6 +23,7 @@ const Header = () => {
     { path: '/pricing', key: 'pricing' },
     { path: '/service', key: 'service' },
     { path: '/bmi', key: 'bmi' },
+    { path: '/blog', key: 'blog' },
   ]
 
   return (
