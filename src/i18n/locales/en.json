@@ -1,0 +1,152 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "classes": "Classes",
+    "pricing": "Pricing",
+    "service": "Service",
+    "bmi": "BMI Calculator",
+    "joinNow": "Join Now"
+  },
+  "hero": {
+    "title": "Transform Your Fitness Into Shape",
+    "subtitle": "Join thousands of members who have transformed their lives with our expert coaches and proven fitness programs. Start your journey today and achieve the body you've always wanted.",
+    "getStarted": "Get Started",
+    "trustedBy": "Trusted by world gym brands"
+  },
+  "stats": {
+    "expertCoaches": "EXPERT COACH",
+    "membersJoined": "MEMBERS JOINED",
+    "fitnessPrograms": "FITNESS PROGRAMS"
+  },
+  "programs": {
+    "title": "OUR PROGRAMS",
+    "subtitle": "Build Your Best Body",
+    "strengthTraining": {
+      "title": "Strength Training",
+      "description": "Build muscle and increase your strength with our comprehensive strength training programs."
+    },
+    "basicYoga": {
+      "title": "Basic Yoga",
+      "description": "Improve flexibility, balance, and mental well-being with our yoga classes."
+    },
+    "healthFitness": {
+      "title": "Health & Fitness",
+      "description": "Achieve overall wellness with our holistic health and fitness approach."
+    },
+    "cardioExercise": {
+      "title": "Cardio Exercise",
+      "description": "Boost your cardiovascular health with our high-energy cardio workouts."
+    },
+    "readMore": "Read More"
+  },
+  "whyChooseUs": {
+    "title": "Why Choose Us",
+    "points": {
+      "expertCoaches": "OVER 150+ EXPERT COACHES",
+      "trainSmarter": "TRAIN SMARTER AND FASTER THAN BEFORE",
+      "flexibleTraining": "FLEXIBLE TRAINING AND PLANS",
+      "unlimitedAccess": "UNLIMITED CLUB ACCESS"
+    },
+    "learnMore": "Learn More"
+  },
+  "trainers": {
+    "title": "Our Trainers"
+  },
+  "pricing": {
+    "title": "Get In Reasonable Price",
+    "basic": {
+      "name": "Basic",
+      "price": "$20",
+      "features": {
+        "feature1": "Access to gym facilities",
+        "feature2": "Basic workout plans",
+        "feature3": "Email support"
+      }
+    },
+    "standard": {
+      "name": "Standard",
+      "price": "$50",
+      "features": {
+        "feature1": "All Basic features",
+        "feature2": "Personal trainer sessions",
+        "feature3": "Nutrition guidance",
+        "feature4": "Priority support"
+      }
+    },
+    "premium": {
+      "name": "Premium",
+      "price": "$100",
+      "features": {
+        "feature1": "All Standard features",
+        "feature2": "Unlimited trainer sessions",
+        "feature3": "Custom meal plans",
+        "feature4": "24/7 support",
+        "feature5": "VIP access"
+      }
+    },
+    "getStarted": "Get Started"
+  },
+  "blog": {
+    "title": "Read our tips and tricks",
+    "subtitle": "Discover expert fitness advice, workout routines, and health tips from our professional trainers.",
+    "viewAll": "View All Posts",
+    "readMore": "Read More",
+    "backToBlog": "Back to Blog",
+    "share": "Share Article",
+    "post1": "Woman bodybuilder training with dumbbells",
+    "post1Excerpt": "Discover effective dumbbell training techniques specifically designed for women looking to build strength and muscle tone.",
+    "post1Content": "Strength training with dumbbells has become increasingly popular among women, and for good reason. This comprehensive guide will walk you through everything you need to know about effective dumbbell training for women.\n\nWhy Dumbbell Training?\n\nDumbbells offer unique advantages for women's fitness routines. Unlike barbells, they allow for independent arm movement, which helps correct muscle imbalances and improves coordination. They're also versatile, space-efficient, and perfect for home workouts.\n\nGetting Started\n\nBefore diving into heavy weights, it's crucial to master proper form. Start with lighter weights (5-10 lbs) and focus on controlled movements. Always warm up with 5-10 minutes of light cardio before your strength training session.\n\nEssential Exercises\n\n1. Dumbbell Squats: Target your glutes, quads, and core. Hold dumbbells at shoulder height and perform squats with proper form.\n\n2. Dumbbell Rows: Excellent for back strength. Keep your back straight and pull the weights toward your torso.\n\n3. Overhead Press: Builds shoulder strength and stability. Press dumbbells overhead while maintaining core engagement.\n\n4. Bicep Curls: Isolate and strengthen your biceps with controlled curling motions.\n\n5. Tricep Extensions: Target the back of your arms for toned triceps.\n\nTraining Schedule\n\nFor beginners, aim for 2-3 sessions per week with at least one rest day between sessions. Each workout should last 30-45 minutes, including warm-up and cool-down.\n\nProgression Tips\n\n- Increase weight gradually (5-10% increments)\n- Focus on form over weight\n- Track your progress in a workout journal\n- Listen to your body and rest when needed\n\nRemember, consistency is key. With dedication and proper technique, you'll see significant improvements in strength, muscle tone, and overall fitness within 8-12 weeks.",
+    "post2": "Bodybuilder training with dumbbells",
+    "post2Excerpt": "Advanced dumbbell training strategies for serious bodybuilders looking to maximize muscle growth and strength gains.",
+    "post2Content": "For serious bodybuilders, dumbbells are not just an alternative to barbells—they're an essential tool for achieving complete muscle development. This guide covers advanced techniques used by professional bodybuilders.\n\nWhy Bodybuilders Love Dumbbells\n\nDumbbells provide greater range of motion compared to barbells, allowing for deeper muscle fiber recruitment. They also enable unilateral training, which is crucial for addressing muscle imbalances and preventing injuries.\n\nAdvanced Training Principles\n\n1. Progressive Overload: Continuously challenge your muscles by gradually increasing weight, reps, or sets.\n\n2. Time Under Tension: Control the tempo of your lifts—slow down the eccentric (lowering) phase to maximize muscle damage and growth.\n\n3. Drop Sets: Start with heavy weight, then immediately reduce weight and continue until failure.\n\n4. Supersets: Pair opposing muscle groups (e.g., biceps and triceps) for maximum efficiency.\n\n5. Rest-Pause Training: Take short breaks (10-20 seconds) between sets to push past normal failure points.\n\nKey Exercises for Mass Building\n\n- Heavy Dumbbell Presses: Build massive chest and shoulders\n- Dumbbell Rows: Develop a thick, wide back\n- Goblet Squats: Build powerful legs and glutes\n- Romanian Deadlifts: Target hamstrings and glutes\n- Lateral Raises: Develop wide, capped shoulders\n\nNutrition for Growth\n\nTraining is only half the equation. To build serious muscle mass, you need:\n\n- High protein intake (1-1.5g per pound of bodyweight)\n- Complex carbohydrates for energy\n- Healthy fats for hormone production\n- Adequate hydration (1 gallon+ per day)\n\nRecovery and Rest\n\nMuscles grow during rest, not during training. Ensure you're getting:\n\n- 7-9 hours of quality sleep per night\n- At least 48 hours rest between training the same muscle groups\n- Active recovery days with light cardio or stretching\n\nSample 5-Day Split\n\nDay 1: Chest & Triceps\nDay 2: Back & Biceps\nDay 3: Legs & Glutes\nDay 4: Shoulders & Traps\nDay 5: Arms (Biceps & Triceps)\n\nRemember, bodybuilding is a marathon, not a sprint. Stay consistent, track your progress, and adjust your program as you advance.",
+    "post3": "Basic Yoga",
+    "post3Excerpt": "A beginner's guide to yoga: learn fundamental poses, breathing techniques, and how to start your yoga journey.",
+    "post3Content": "Yoga is more than just physical exercise—it's a holistic practice that combines movement, breath, and mindfulness. Whether you're looking to improve flexibility, reduce stress, or find inner peace, this beginner's guide will help you start your yoga journey.\n\nWhat is Yoga?\n\nYoga originated in ancient India over 5,000 years ago. The word 'yoga' means 'union'—the union of mind, body, and spirit. Modern yoga combines physical postures (asanas), breathing exercises (pranayama), and meditation.\n\nBenefits of Yoga\n\n- Improved flexibility and balance\n- Increased strength and muscle tone\n- Better posture and alignment\n- Reduced stress and anxiety\n- Enhanced mental clarity and focus\n- Better sleep quality\n- Improved cardiovascular health\n\nEssential Equipment\n\n- Yoga mat (non-slip surface)\n- Comfortable, stretchy clothing\n- Optional: yoga blocks, straps, and bolsters\n\nBasic Poses for Beginners\n\n1. Mountain Pose (Tadasana): Foundation of all standing poses. Stand tall with feet together, arms at sides.\n\n2. Downward-Facing Dog (Adho Mukha Svanasana): Strengthens arms and legs, stretches hamstrings.\n\n3. Warrior I (Virabhadrasana I): Builds leg strength and opens hips.\n\n4. Child's Pose (Balasana): Resting pose that stretches hips and back.\n\n5. Tree Pose (Vrikshasana): Improves balance and focus.\n\n6. Corpse Pose (Savasana): Final relaxation pose, essential for recovery.\n\nBreathing Techniques\n\nPranayama (breath control) is fundamental to yoga practice:\n\n- Deep Belly Breathing: Inhale through nose, expanding belly. Exhale slowly.\n- Ujjayi Breath: Slightly constrict throat to create ocean-like sound.\n- Alternate Nostril Breathing: Calms nervous system and balances energy.\n\nStarting Your Practice\n\n1. Find a quiet space with room to move\n2. Start with 15-20 minute sessions\n3. Practice 3-4 times per week\n4. Focus on form over depth\n5. Listen to your body—don't push through pain\n\nCommon Mistakes to Avoid\n\n- Comparing yourself to others\n- Holding your breath\n- Pushing too hard too fast\n- Skipping warm-up and cool-down\n- Ignoring alignment cues\n\nBuilding a Routine\n\nMorning Routine (15 minutes):\n- 5 min warm-up\n- 8 min basic poses\n- 2 min meditation\n\nEvening Routine (20 minutes):\n- 5 min warm-up\n- 12 min gentle poses\n- 3 min relaxation\n\nYoga is a personal journey. There's no 'perfect' pose—only your best effort in each moment. Be patient with yourself, stay consistent, and enjoy the process of self-discovery.",
+    "post4": "Cardio Exercise",
+    "post4Excerpt": "Maximize your cardiovascular health with effective cardio workouts, training tips, and heart-healthy exercise routines.",
+    "post4Content": "Cardiovascular exercise, commonly known as cardio, is essential for heart health, weight management, and overall fitness. This comprehensive guide will help you understand different types of cardio and how to incorporate them effectively into your routine.\n\nWhat is Cardio?\n\nCardiovascular exercise is any activity that increases your heart rate and breathing rate, improving the efficiency of your heart, lungs, and circulatory system. Regular cardio training strengthens your heart muscle and improves oxygen delivery throughout your body.\n\nBenefits of Cardio Exercise\n\n- Improved heart health and reduced risk of heart disease\n- Increased calorie burn and weight management\n- Better lung capacity and respiratory function\n- Enhanced mood and reduced stress\n- Better sleep quality\n- Increased energy levels\n- Improved immune function\n- Lower blood pressure and cholesterol\n\nTypes of Cardio\n\n1. Low-Intensity Steady State (LISS):\n   - Walking, slow jogging, cycling\n   - 60-70% max heart rate\n   - 30-60 minutes duration\n   - Great for beginners and recovery days\n\n2. Moderate-Intensity Cardio:\n   - Brisk walking, jogging, swimming\n   - 70-80% max heart rate\n   - 20-30 minutes duration\n   - Ideal for fat burning\n\n3. High-Intensity Interval Training (HIIT):\n   - Sprint intervals, burpees, jump rope\n   - 80-95% max heart rate\n   - 15-25 minutes duration\n   - Maximum calorie burn in minimal time\n\n4. Circuit Training:\n   - Combination of strength and cardio\n   - Keeps heart rate elevated\n   - Full-body workout\n\nGetting Started\n\nBefore starting any cardio program:\n\n1. Consult with a healthcare provider if you have health concerns\n2. Start gradually—don't jump into intense workouts\n3. Invest in proper footwear\n4. Stay hydrated before, during, and after exercise\n5. Warm up for 5-10 minutes before each session\n\nSample Workouts\n\nBeginner (20 minutes):\n- 5 min warm-up walk\n- 10 min steady jog/walk intervals\n- 5 min cool-down walk\n\nIntermediate (30 minutes):\n- 5 min warm-up\n- 20 min moderate-intensity running\n- 5 min cool-down and stretching\n\nAdvanced HIIT (20 minutes):\n- 5 min warm-up\n- 8 rounds: 30 sec sprint, 90 sec recovery\n- 5 min cool-down\n\nMonitoring Intensity\n\nUse the Talk Test:\n- Low intensity: Can sing comfortably\n- Moderate: Can hold a conversation\n- High: Can only say a few words\n\nTarget Heart Rate Zones:\n- 50-60%: Recovery zone\n- 60-70%: Fat burning zone\n- 70-80%: Aerobic zone\n- 80-90%: Anaerobic zone\n- 90-100%: Maximum effort\n\nFrequency Recommendations\n\n- Beginners: 3-4 times per week, 20-30 minutes\n- Intermediate: 4-5 times per week, 30-45 minutes\n- Advanced: 5-6 times per week, 45-60 minutes\n\nRemember to include rest days for recovery. Overtraining can lead to injury and burnout.\n\nCardio and Weight Loss\n\nFor weight loss, combine cardio with strength training and proper nutrition:\n\n- Cardio creates calorie deficit\n- Strength training preserves muscle mass\n- Nutrition provides fuel and recovery\n\nAim for a 500-750 calorie daily deficit for sustainable weight loss of 1-1.5 lbs per week.\n\nStaying Motivated\n\n- Set specific, measurable goals\n- Track your progress\n- Vary your workouts to prevent boredom\n- Find activities you enjoy\n- Work out with a partner or group\n- Reward yourself for milestones\n\nCardio exercise is a cornerstone of fitness. Find activities you enjoy, start at an appropriate level, and gradually increase intensity and duration. Your heart will thank you!"
+  },
+  "footer": {
+    "description": "Transform your fitness journey with expert coaches and proven programs. Join thousands of satisfied members today.",
+    "ourLink": "Our Link",
+    "quickLink": "Quick Link",
+    "service": "Service",
+    "social": "Social",
+    "subscribe": "Subscribe",
+    "emailPlaceholder": "Enter your email"
+  },
+  "about": {
+    "title": "About Us",
+    "content": "We are dedicated to helping you achieve your fitness goals with expert guidance and proven programs."
+  },
+  "classes": {
+    "title": "Our Classes",
+    "content": "Explore our wide range of fitness classes designed for all levels."
+  },
+  "service": {
+    "title": "Our Services",
+    "content": "We offer comprehensive fitness services to help you reach your goals."
+  },
+  "bmi": {
+    "title": "BMI Calculator",
+    "description": "Calculate your Body Mass Index to understand your body composition and health status.",
+    "calculator": "BMI Calculator",
+    "height": "Height",
+    "weight": "Weight",
+    "calculate": "Calculate BMI",
+    "reset": "Reset",
+    "resultDescription": "Your BMI result indicates your body composition category.",
+    "categories": {
+      "underweight": "Underweight",
+      "underweightDesc": "You may need to gain weight. Consult with a healthcare professional.",
+      "normal": "Normal Weight",
+      "normalDesc": "Congratulations! You have a healthy weight for your height.",
+      "overweight": "Overweight",
+      "overweightDesc": "Consider a balanced diet and regular exercise to reach a healthy weight.",
+      "obese": "Obese",
+      "obeseDesc": "It's important to consult with a healthcare professional for a weight management plan."
+    }
+  }
+}
+
